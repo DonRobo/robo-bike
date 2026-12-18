@@ -127,7 +127,7 @@ dependencies {
     implementation("com.materialkolor:material-kolor:5.0.1") // colour scheme from the Robo Bike green, harmonized fixed colours
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-tooling-preview")
-    implementation("androidx.activity:activity-compose:1.13.0")
+    implementation("androidx.activity:activity-compose:1.13.1")
     implementation("androidx.appcompat:appcompat:1.8.0") // per-app language on API 31/32 (AppCompatDelegate)
     implementation("androidx.navigation:navigation-compose:2.9.8")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
